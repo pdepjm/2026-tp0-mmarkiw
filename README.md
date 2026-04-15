@@ -1,4 +1,4 @@
-<h2 id=titulo> La presentacion mas larga y aburrida del mundo... Perdon </h2>
+<h2 id=titulo> La presentacion mas larga y aburrida del mundo... Perdon :) </h2>
 <pre> 
 Mi nombre es Mariana Katerina Markiw, mi legajo es 2329943 y tengo 19 años. No tengo ni idea 
 de que decir respecto de mi. No tengo color favorito, no tengocomida favorita y no tengo
